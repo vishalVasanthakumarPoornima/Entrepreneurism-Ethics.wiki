@@ -1,0 +1,26 @@
+# **A. Core Items**
+
+CareSphere is committed to the responsible use of AI within the health sector. We will be guided in the development and deployment of our diagnostic AI tools by ethical considerations on patient safety, data security, fairness, and transparency. The set of guiding core principles behind the operations are summarized in this Ethics Policy as follows:
+
+Patient Consent and Autonomy: We will make sure that all patients and medical professionals using our diagnostic tools are clearly explained to regarding how our AI system works and what kind of data it collects. No data must be used without explicit consent from the patients, purveying them with full understanding of how their data is being processed and stored. They would also be allowed to withdraw consent any time, subject to the proviso that they must be given mechanisms whereby access, review, and erasure of data are possible.
+
+Data Security and Privacy Considering the sensitivity of medical information, we are fully committed to adhering to the standards put forward by GDPR and HIPAA. The system will enforce encryption of patient data under all conditions, whether it is in transit, at rest, or in process. This includes quarterly audits and security assessments for the detection of potential vulnerabilities in further strengthening barriers against unauthorized access.
+
+Fairness and Nondiscrimination: AI systems can perpetuate bias unless explicitly addressed. We believe our diagnosis algorithms should always be training using diverse and representative data sets that can avoid biases that may harm underrepresented or other marginalized groups of patients. Finally, we will periodically test our AI models to identify and mitigate any prospective biases that could result in less-than-fair-and-accurate diagnoses from different demographics.
+
+Transparency and Explainability: We believe trust is built with transparency. Our AI diagnostic tool will strive to give clear explanations for all recommendations. The qualitative factors influencing each diagnosis will be represented to healthcare professionals in understanding the reasoning of the AI. We will also document the details of our algorithms and their updates, making them accessible to the medical community for openness in our development process.
+
+Accountability and Continuous Improvement We realize that AI technologies are never static; similarly, neither are our guidelines on ethics. We will create an independent ethics board that will periodically review our practices for possible risks and recommend ways for us to improve. Regular audits and feedback loops enable us to stay abreast of the newest best practices regarding AI ethics and to make necessary updates to our policies.
+
+# **B. Board**
+
+We have appointed three senior professionals to our Ethics Board to give ethical oversight for our company. All three bring rich experience in both AI technology and healthcare that will surely help keep CareSphere at the forefront of ethical considerations.
+
+1. Dr. Fei-Fei Li is an accomplished AI researcher and co-director of the Stanford Human-Centered AI Institute and former Chief Scientist at Google Cloud AI. She works on advancing AI technologies while at the same time keeping in mind that those technologies have to be human-centered. With Dr. Li, we had both the technical and the other ethical implications of AI represented on our board. She was chosen for her commitment to interdisciplinary research and the advocacy of fairness in AI, which fits into CareSphere's goal of developing diagnostic tools that make considerations for patient well-being and equity.
+
+2. Dr. Timnit Gebru is a well-renowned researcher in AI ethics and the cofounder of DAIR. She has been vocal about addressing biases in AI systems, especially in health care and other life and death areas. Given her experience with analyzing race, gender, and power in AI, this work aligns directly with our commitment to fairness and nondiscrimination in our diagnostic tools. We chose Dr. Gebru because of her extensive experience in identifying and mitigating algorithmic biases, making sure that our tools do not inadvertently harm already marginalized communities.
+
+3. Dr. Eric Topol is a leading figure in the intersection of medicine and AI. The cardiologist and author of Deep Medicine, he investigated the potential of AI in transforming health care by way of better diagnostics, treatment, and patient outcomes. It is also important to note that Dr. Topol deeply respects the advocacy of patient autonomy and privacy, which are at the center of our ethics policy. We chose him for his medical expertise and deep understanding of how AI can be brought into healthcare settings in an ethical manner-ensuring that our tools enhance and do not replace the human touch in patient care.
+
+These Ethics Board members will play a critical role in guiding strategic decisions at CareSphere, ensuring that our AI systems are responsibly developed and consider the highest ethical standards. They will meet quarterly to review our progress, provide recommendations, and help us through the complex ethical challenges arising in the field of AI-driven healthcare diagnostics.
+
