@@ -1,1 +1,1 @@
-Welcome to the Entrepreneurism-Ethics1 wiki!
+Welcome to the Entrepreneurism-Ethics wiki!
